@@ -1,0 +1,16 @@
+{
+  "name": "checkout-pricing-service",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Minimal Express checkout pricing service for Formatio Railpack auto-OTel and Automatic Fix PR verification",
+  "main": "app.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
